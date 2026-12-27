@@ -142,5 +142,23 @@
     "rpm": "pixeltetris-1.0-10.aarch64.rpm",
     "sha": "a7d143d1a471233c35571f4fd9ee2e9ca1c615d5566a7b939e11e94cbb25d62f",
     "size": 0.07
+  },
+  {
+    "key": "rainette",
+    "title": "Rainette",
+    "project": "motobecane41/rainette-sailfish",
+    "tag": "v1.0-3",
+    "genre": {
+      "en": "Arcade",
+      "fr": "Arcade"
+    },
+    "summary": {
+      "en": "Hop across roads and rivers to catch fireflies.",
+      "fr": "Traverse les routes et les rivières pour attraper les lucioles."
+    },
+    "color": "#b4f56b",
+    "rpm": "rainette-1.0-3.aarch64.rpm",
+    "sha": "5b4e1b44a9eb1a1f14a64b51e849f8327c9e180e8fe7d05551143fda24e607f3",
+    "size": 0.07
   }
 ]

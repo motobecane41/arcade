@@ -39,7 +39,7 @@ sources you trust.
 ## Adjust touch controls
 
 Open **Control settings** from the pull-down menu. **Control size** changes
-the visible controls across all eight games. The **×** in the top-left corner
+the visible controls across all nine games. The **×** in the top-left corner
 returns you to Arcade. Both features require the updated game packages.
 
 The button touch radius changes how far outside a visible button you can tap.
@@ -62,9 +62,9 @@ Arcade saves each slider when you release it. Tap **Reset** to restore the
 default control size and the defaults for the selected category. Restart the game to apply changes. The preview shows how much space each side gets.
 For example, setting the left zone to 60% leaves 40% for the right zone.
 
-The eight catalog releases use the following controls.
+The nine catalog releases use the following controls.
 
-- SuperTux uses the stick dead zone and button touch radius.
+- SuperTux and Rainette use the stick dead zone and button touch radius.
 - Toppler, Open Invaders and PixelTetris use the button touch radius.
 - Bitume, Fracas, Orbite and Chromium B.S.U. use the left and right touch zones.
 
