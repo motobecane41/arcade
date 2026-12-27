@@ -142,59 +142,5 @@
     "rpm": "pixeltetris-1.0-8.aarch64.rpm",
     "sha": "10c443c12d2251ec96d54ad54cd4d6f360a4f86935bc9d57e0054bbbba75fe8d",
     "size": 0.07
-  },
-  {
-    "key": "grimpe",
-    "title": "Grimpe",
-    "project": "motobecane41/grimpe-sailfish",
-    "tag": "v1.0-2",
-    "genre": {
-      "en": "Skill",
-      "fr": "Adresse"
-    },
-    "summary": {
-      "en": "Climb the tower using just two controls.",
-      "fr": "Monte au sommet de la tour avec deux commandes."
-    },
-    "color": "#c2ee74",
-    "rpm": "grimpe-1.0-2.aarch64.rpm",
-    "sha": "2cdcdc9184fc64b71b0af5afc3057880b916967ca52770228148b06efff10187",
-    "size": 0.05
-  },
-  {
-    "key": "carcrashgo",
-    "title": "CarCrash Go",
-    "project": "motobecane41/carcrashgo-sailfish",
-    "tag": "v2.0-2",
-    "genre": {
-      "en": "Arcade",
-      "fr": "Arcade"
-    },
-    "summary": {
-      "en": "Stay in control as you weave through traffic.",
-      "fr": "Garde le contrôle au milieu du trafic."
-    },
-    "color": "#ff9aa1",
-    "rpm": "carcrashgo-2.0-2.aarch64.rpm",
-    "sha": "53410513b1155b63cb7751106f549fd98ff3bc05b80bf2bfbbb482e4d488e667",
-    "size": 0.23
-  },
-  {
-    "key": "cannonball",
-    "title": "CannonBall",
-    "project": "motobecane41/cannonball-sailfish",
-    "tag": "v0.1-7",
-    "genre": {
-      "en": "Racing",
-      "fr": "Course"
-    },
-    "summary": {
-      "en": "Engine only. Supply your own ROMs to play.",
-      "fr": "Moteur seul. Tes ROM sont nécessaires pour jouer."
-    },
-    "color": "#ffa56f",
-    "rpm": "cannonball-0.1-7.aarch64.rpm",
-    "sha": "2f9751b1b84fb82ca1ec21d6ed47f09dd02fd9db246fb7dded2fde99b5c939fe",
-    "size": 0.56
   }
 ]
