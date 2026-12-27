@@ -3,7 +3,7 @@
     "key": "toppler",
     "title": "Toppler",
     "project": "motobecane41/toppler-sailfish",
-    "tag": "v1.3-11",
+    "tag": "v1.3-12",
     "genre": {
       "en": "Skill",
       "fr": "Adresse"
@@ -13,15 +13,15 @@
       "fr": "Gravis les tours et déjoue leurs mécanismes."
     },
     "color": "#5cf0cc",
-    "rpm": "toppler-1.3-11.aarch64.rpm",
-    "sha": "7e63caec525ec45f65c3b7f837e047f7f02d21ca4a91d5111780f29987525a55",
+    "rpm": "toppler-1.3-12.aarch64.rpm",
+    "sha": "72039046b434f7e5be2fc9768d7f8ee8b9c87577eb3b023871cfe58b84193527",
     "size": 6.37
   },
   {
     "key": "bitume",
     "title": "Bitume",
     "project": "motobecane41/bitume-sailfish",
-    "tag": "v1.0-3",
+    "tag": "v1.0-4",
     "genre": {
       "en": "Racing",
       "fr": "Course"
@@ -31,15 +31,15 @@
       "fr": "Enchaîne les virages sur la route."
     },
     "color": "#ff775c",
-    "rpm": "bitume-1.0-3.aarch64.rpm",
-    "sha": "3d5de38b9ffd872ff514828d4d950202c101ed43d6820bb0e99153fd93b9fdeb",
-    "size": 0.07
+    "rpm": "bitume-1.0-4.aarch64.rpm",
+    "sha": "3c552b8b5269086ad2aabedbf44864012c30f8670407be5444232cb9a1ed55c6",
+    "size": 0.08
   },
   {
     "key": "open-invaders",
     "title": "Open Invaders",
     "project": "motobecane41/open-invaders-sailfish",
-    "tag": "v0.3-4",
+    "tag": "v0.3-5",
     "genre": {
       "en": "Space shooter",
       "fr": "Tir spatial"
@@ -49,15 +49,15 @@
       "fr": "Repousse les vagues d’envahisseurs."
     },
     "color": "#b4fa74",
-    "rpm": "open-invaders-0.3-4.aarch64.rpm",
-    "sha": "f65444e620a94e8b44975af2c63f867afd1f39614d901f4e549c9b94e962e527",
+    "rpm": "open-invaders-0.3-5.aarch64.rpm",
+    "sha": "d255cfdc3459946d3ba566d764d83901279f16d94b3553262956c21ebe4cbca5",
     "size": 3.05
   },
   {
     "key": "fracas",
     "title": "Fracas",
     "project": "motobecane41/fracas-sailfish",
-    "tag": "v1.0-3",
+    "tag": "v1.0-4",
     "genre": {
       "en": "Brick breaker",
       "fr": "Casse-briques"
@@ -67,15 +67,15 @@
       "fr": "Maintiens la balle en jeu et casse le mur."
     },
     "color": "#facc59",
-    "rpm": "fracas-1.0-3.aarch64.rpm",
-    "sha": "15ebb8fe850af37ec6d10978dd8adbb38de77410a971cd33bee2e40c3bcaec87",
-    "size": 0.02
+    "rpm": "fracas-1.0-4.aarch64.rpm",
+    "sha": "0fe8c31e47ddf02d0f9470c21c9c5a35534ef93e3edf86011c6617d4b0bb2522",
+    "size": 0.03
   },
   {
     "key": "supertux2",
     "title": "SuperTux",
     "project": "motobecane41/supertux-sailfish",
-    "tag": "v0.6.3-5",
+    "tag": "v0.6.3-6",
     "genre": {
       "en": "Platformer",
       "fr": "Plateforme"
@@ -85,15 +85,15 @@
       "fr": "Traverse les paysages glacés avec Tux."
     },
     "color": "#81d5ff",
-    "rpm": "supertux2-0.6.3-5.aarch64.rpm",
-    "sha": "4c124084e99417d16cec792d078edbead9e74d6d3d65e04c2098cf64e6084a9e",
+    "rpm": "supertux2-0.6.3-6.aarch64.rpm",
+    "sha": "752c56c3e23fe04e253e87f2407b1e16d7b612653964f0aade0be6545cd19fa6",
     "size": 169.26
   },
   {
     "key": "orbite",
     "title": "Orbite",
     "project": "motobecane41/orbite-sailfish",
-    "tag": "v2.0-3",
+    "tag": "v2.0-4",
     "genre": {
       "en": "Lunar racing",
       "fr": "Course lunaire"
@@ -103,15 +103,15 @@
       "fr": "Traverse douze lunes, de Io à Luna."
     },
     "color": "#ce9eff",
-    "rpm": "orbite-2.0-3.aarch64.rpm",
-    "sha": "a0c3242ae5041e065b0dffe6c85a9e1533a99f4e70bf05fbee37b1909585389d",
-    "size": 0.08
+    "rpm": "orbite-2.0-4.aarch64.rpm",
+    "sha": "64b53ffb757c6a4043dff399773aeea8cda520a2c7da4dc3092ca65c252bd77f",
+    "size": 0.09
   },
   {
     "key": "chromium-bsu",
     "title": "Chromium B.S.U.",
     "project": "motobecane41/chromium-bsu-sailfish",
-    "tag": "v0.9.16.1-8",
+    "tag": "v0.9.16.1-9",
     "genre": {
       "en": "Space shooter",
       "fr": "Tir spatial"
@@ -121,15 +121,15 @@
       "fr": "Pilote ton chasseur et protège le convoi."
     },
     "color": "#ff8787",
-    "rpm": "chromium-bsu-0.9.16.1-8.aarch64.rpm",
-    "sha": "4ab2b037a396274356400c79264467f89c7e88f946eaea55dc3645340d96bfc3",
-    "size": 1.59
+    "rpm": "chromium-bsu-0.9.16.1-9.aarch64.rpm",
+    "sha": "9b0280a86e5287210972021587eaedb73394e54f5edb65ac6fc4ef0b4f992c09",
+    "size": 1.6
   },
   {
     "key": "pixeltetris",
     "title": "PixelTetris",
     "project": "motobecane41/pixeltetris-sailfish",
-    "tag": "v1.0-9",
+    "tag": "v1.0-10",
     "genre": {
       "en": "Puzzle",
       "fr": "Puzzle"
@@ -139,8 +139,8 @@
       "fr": "Assemble les pièces et complète les lignes."
     },
     "color": "#51e3f7",
-    "rpm": "pixeltetris-1.0-9.aarch64.rpm",
-    "sha": "bd8fbd28321b11adc3ccad123cee6ce7d2e3ca6cca85fb144cd3569938aae00c",
+    "rpm": "pixeltetris-1.0-10.aarch64.rpm",
+    "sha": "a7d143d1a471233c35571f4fd9ee2e9ca1c615d5566a7b939e11e94cbb25d62f",
     "size": 0.07
   }
 ]

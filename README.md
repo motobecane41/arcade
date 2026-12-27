@@ -1,6 +1,6 @@
-# Harbour Arcade
+# Arcade
 
-Harbour Arcade is a game launcher for 64-bit ARM devices running Sailfish OS.
+Arcade is a game launcher for 64-bit ARM devices running Sailfish OS.
 Browse games, install individual RPMs and adjust touch controls across compatible games.
 
 The first public release of the launcher is in preparation.
